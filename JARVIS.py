@@ -22,7 +22,6 @@ import pyautogui
 import PyPDF2
 from Recordings import Record_Option
 from PIL import ImageGrab
-import pyaudio
 import wave
 import numpy as np 
 from PhoneNumer import Phonenumber_location_tracker
